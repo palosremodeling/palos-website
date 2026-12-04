@@ -32,100 +32,36 @@
       "description": "Interior renovations, carpentry and home improvements."
     }
   ],
-  "projects": [
-    {
-      "title": "Modern black & gold kitchen",
-      "description": "Design concept featuring shaker cabinetry, gold hardware, marble-look surfaces and a waterfall countertop.",
-      "photos": [
-        {
-          "image": "/images/project-11.jpg",
-          "label": "Before",
-          "alt": "Original kitchen with wood cabinets"
-        },
-        {
-          "image": "/images/project-12.jpg",
-          "label": "Proposed design",
-          "alt": "Proposed kitchen design with black cabinets and waterfall countertop"
-        }
-      ]
-    },
+    "projects": [
     {
       "title": "Complete basement transformation",
-      "description": "From exposed framing to a bright living area with kitchen, recessed lighting and wood-look flooring.",
+      "description": "Full basement renovation featuring a kitchen, luxury vinyl flooring, recessed lighting and a remodeled staircase.",
       "photos": [
         {
-          "image": "/images/project-1.jpg",
+          "image": "/images/IMG_6590.jpeg",
           "label": "Before",
-          "alt": "Complete basement transformation \u2014 Before"
+          "alt": "Unfinished basement"
         },
         {
-          "image": "/images/project-2.jpg",
+          "image": "/images/IMG_7035.jpeg",
           "label": "After",
-          "alt": "Complete basement transformation \u2014 After"
+          "alt": "Beautiful finished basement"
         }
       ]
     },
     {
-      "title": "Marble-look bathroom",
-      "description": "Large-format marble-look tile, freestanding tub and gold fixtures.",
+      "title": "Modern bathroom remodeling",
+      "description": "Custom walk-in shower, beautiful tile, wood vanity and illuminated mirror.",
       "photos": [
         {
-          "image": "/images/project-3.jpg",
-          "label": "Before",
-          "alt": "Marble-look bathroom \u2014 Before"
-        },
-        {
-          "image": "/images/project-4.jpg",
-          "label": "Renovation progress",
-          "alt": "Marble-look bathroom \u2014 Renovation progress"
-        }
-      ]
-    },
-    {
-      "title": "Blue and gold bathroom",
-      "description": "Blue stone-look tile, walk-in shower and white vanity.",
-      "photos": [
-        {
-          "image": "/images/project-5.jpg",
-          "label": "Before",
-          "alt": "Blue and gold bathroom \u2014 Before"
-        },
-        {
-          "image": "/images/project-6.jpg",
-          "label": "Renovation progress",
-          "alt": "Blue and gold bathroom \u2014 Renovation progress"
-        }
-      ]
-    },
-    {
-      "title": "Basement bathroom",
-      "description": "Gray tile, glass shower enclosure and updated vanity.",
-      "photos": [
-        {
-          "image": "/images/project-7.jpg",
-          "label": "Before",
-          "alt": "Basement bathroom \u2014 Before"
-        },
-        {
-          "image": "/images/project-8.jpg",
-          "label": "After",
-          "alt": "Basement bathroom \u2014 After"
-        }
-      ]
-    },
-    {
-      "title": "Modern bathroom",
-      "description": "Walk-in shower, wood vanity and illuminated mirror.",
-      "photos": [
-        {
-          "image": "/images/project-9.jpg",
+          "image": "/images/IMG_0023.jpeg",
           "label": "During",
-          "alt": "Modern bathroom \u2014 During"
+          "alt": "Bathroom under renovation"
         },
         {
-          "image": "/images/project-10.jpg",
+          "image": "/images/IMG_0235.jpeg",
           "label": "After",
-          "alt": "Modern bathroom \u2014 After"
+          "alt": "Completed modern bathroom"
         }
       ]
     }
