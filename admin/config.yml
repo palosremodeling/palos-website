@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: YOUR-GITHUB-USERNAME/palos-remodeling
+  repo: palosremodeling/palos-website
   branch: main
 media_folder: images
 public_folder: /images
