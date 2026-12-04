@@ -1,0 +1,134 @@
+{
+  "headline": "Transform your house into your dream home.",
+  "intro": "Thoughtful design. Quality craftsmanship. Home remodeling built around the way you live.",
+  "hero_image": "/images/project-2.jpg",
+  "phone": "(773) 733-8772",
+  "email": "palosremodeling@gmail.com",
+  "about": "Palos Remodeling is a local general contracting and interior remodeling business serving Palos Park and the surrounding Chicago suburbs. We focus on practical solutions, careful workmanship and clear communication throughout your renovation.",
+  "area": "Serving Palos Park, Palos Heights, Orland Park, Tinley Park, Bridgeview, Burr Ridge and surrounding communities.",
+  "services": [
+    {
+      "title": "Kitchen remodeling",
+      "description": "Cabinets, countertops, backsplashes, flooring and layout updates."
+    },
+    {
+      "title": "Bathroom remodeling",
+      "description": "Custom showers, tile, vanities and complete bathroom renovations."
+    },
+    {
+      "title": "Basement finishing",
+      "description": "Turn unused space into comfortable, functional living areas."
+    },
+    {
+      "title": "Flooring & tile",
+      "description": "Luxury vinyl plank, tile and finish trim installation."
+    },
+    {
+      "title": "Painting & drywall",
+      "description": "Interior painting, drywall repairs and detailed finish work."
+    },
+    {
+      "title": "General remodeling",
+      "description": "Interior renovations, carpentry and home improvements."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Modern black & gold kitchen",
+      "description": "Design concept featuring shaker cabinetry, gold hardware, marble-look surfaces and a waterfall countertop.",
+      "photos": [
+        {
+          "image": "/images/project-11.jpg",
+          "label": "Before",
+          "alt": "Original kitchen with wood cabinets"
+        },
+        {
+          "image": "/images/project-12.jpg",
+          "label": "Proposed design",
+          "alt": "Proposed kitchen design with black cabinets and waterfall countertop"
+        }
+      ]
+    },
+    {
+      "title": "Complete basement transformation",
+      "description": "From exposed framing to a bright living area with kitchen, recessed lighting and wood-look flooring.",
+      "photos": [
+        {
+          "image": "/images/project-1.jpg",
+          "label": "Before",
+          "alt": "Complete basement transformation \u2014 Before"
+        },
+        {
+          "image": "/images/project-2.jpg",
+          "label": "After",
+          "alt": "Complete basement transformation \u2014 After"
+        }
+      ]
+    },
+    {
+      "title": "Marble-look bathroom",
+      "description": "Large-format marble-look tile, freestanding tub and gold fixtures.",
+      "photos": [
+        {
+          "image": "/images/project-3.jpg",
+          "label": "Before",
+          "alt": "Marble-look bathroom \u2014 Before"
+        },
+        {
+          "image": "/images/project-4.jpg",
+          "label": "Renovation progress",
+          "alt": "Marble-look bathroom \u2014 Renovation progress"
+        }
+      ]
+    },
+    {
+      "title": "Blue and gold bathroom",
+      "description": "Blue stone-look tile, walk-in shower and white vanity.",
+      "photos": [
+        {
+          "image": "/images/project-5.jpg",
+          "label": "Before",
+          "alt": "Blue and gold bathroom \u2014 Before"
+        },
+        {
+          "image": "/images/project-6.jpg",
+          "label": "Renovation progress",
+          "alt": "Blue and gold bathroom \u2014 Renovation progress"
+        }
+      ]
+    },
+    {
+      "title": "Basement bathroom",
+      "description": "Gray tile, glass shower enclosure and updated vanity.",
+      "photos": [
+        {
+          "image": "/images/project-7.jpg",
+          "label": "Before",
+          "alt": "Basement bathroom \u2014 Before"
+        },
+        {
+          "image": "/images/project-8.jpg",
+          "label": "After",
+          "alt": "Basement bathroom \u2014 After"
+        }
+      ]
+    },
+    {
+      "title": "Modern bathroom",
+      "description": "Walk-in shower, wood vanity and illuminated mirror.",
+      "photos": [
+        {
+          "image": "/images/project-9.jpg",
+          "label": "During",
+          "alt": "Modern bathroom \u2014 During"
+        },
+        {
+          "image": "/images/project-10.jpg",
+          "label": "After",
+          "alt": "Modern bathroom \u2014 After"
+        }
+      ]
+    }
+  ],
+  "reviews": []
+}
