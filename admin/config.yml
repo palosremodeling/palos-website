@@ -1,0 +1,81 @@
+backend:
+  name: github
+  repo: YOUR-GITHUB-USERNAME/palos-remodeling
+  branch: main
+media_folder: images
+public_folder: /images
+site_url: https://palosremodeling.com
+collections:
+- name: website
+  label: Website content
+  files:
+  - name: site
+    label: Manage website
+    file: content/site.json
+    format: json
+    fields:
+    - label: Homepage headline
+      name: headline
+      widget: string
+    - label: Homepage introduction
+      name: intro
+      widget: text
+    - label: Homepage photo
+      name: hero_image
+      widget: image
+    - label: Business phone
+      name: phone
+      widget: string
+    - label: Business email
+      name: email
+      widget: string
+    - label: About company
+      name: about
+      widget: text
+    - label: Service area
+      name: area
+      widget: text
+    - label: Services
+      name: services
+      widget: list
+      fields:
+      - label: Service name
+        name: title
+        widget: string
+      - label: Description
+        name: description
+        widget: text
+    - label: Projects
+      name: projects
+      widget: list
+      fields:
+      - label: Project name
+        name: title
+        widget: string
+      - label: Description
+        name: description
+        widget: text
+      - label: Photos
+        name: photos
+        widget: list
+        fields:
+        - label: Photo
+          name: image
+          widget: image
+        - label: Caption (Before, After, Proposed design, etc.)
+          name: label
+          widget: string
+        - label: Image description
+          name: alt
+          widget: string
+    - label: Customer reviews
+      name: reviews
+      widget: list
+      required: false
+      fields:
+      - label: Customer name
+        name: name
+        widget: string
+      - label: Review
+        name: quote
+        widget: text
